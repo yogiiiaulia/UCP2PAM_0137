@@ -4,21 +4,24 @@ package com.example.ternakku.data.model
 import com.google.gson.annotations.SerializedName
 
 data class Hewan(
-    @SerializedName("id")
     val id: Int,
-
-    @SerializedName("nama")
     val nama: String,
-
-    @SerializedName("jenis")
     val jenis: String,
 
     @SerializedName("tanggal_lahir")
-    val tanggalLahir: String,
+    val tanggalLahir: String?,
 
-    @SerializedName("harga")
-    val harga: Double,
+    val harga: Int,
+    val status: String
+)
 
-    @SerializedName("status")
+data class HewanRequest(
+    val nama: String,
+    val jenis: String,
+
+    @SerializedName("tanggal_lahir")
+    val tanggalLahir: String?,
+
+    val harga: Int,
     val status: String
 )
