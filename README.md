@@ -5,7 +5,8 @@ Login
 <img width="1917" height="1078" alt="Screenshot 2026-12-09 194010" src="https://github.com/user-attachments/assets/5d32768a-c2b0-4daa-90b0-7c65bd07b4e3" />
 
 Post
-<img width="1917" height="1078" alt="Screenshot 2026-12-09 194010" src="https://github.com/user-attachments/assets/269a8ea1-ca62-4013-abe4-4c635741fe02" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-09 194054" src="https://github.com/user-attachments/assets/eafcf84e-1cb9-4302-95f9-cc721b735c72" />
+
 
 Put
 <img width="1917" height="1078" alt="Screenshot 2026-12-09 194142" src="https://github.com/user-attachments/assets/51afb9f2-effd-4271-8daf-9de7a83dc96a" />
